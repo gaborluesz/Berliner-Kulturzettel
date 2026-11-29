@@ -1,56 +1,6 @@
 {
-  "generated": "2026-11-28T14:57:07.714445+00:00",
+  "generated": "2026-11-29T14:56:27.410320+00:00",
   "events": [
-    {
-      "id": "dd3626a0ff",
-      "title": "beschenkt",
-      "category": "Konzert",
-      "venue": "Konzerthaus Berlin",
-      "date": "2026-11-28",
-      "time": "20:00",
-      "url": "https://www.konzerthaus.de/de/programm/beschenkt/12520",
-      "description": "Ein Adventskalender aus Musik, Tanz und Wort"
-    },
-    {
-      "id": "7edec2834e",
-      "title": "Familienführung",
-      "category": "Konzert",
-      "venue": "Konzerthaus Berlin",
-      "date": "2026-11-28",
-      "time": "20:00",
-      "url": "https://www.konzerthaus.de/de/programm/familienfuhrung/12966",
-      "description": "„Wir entdecken das Konzerthaus“"
-    },
-    {
-      "id": "b226c12a60",
-      "title": "Führung durch das Konzerthaus Berlin",
-      "category": "Konzert",
-      "venue": "Konzerthaus Berlin",
-      "date": "2026-11-28",
-      "time": "20:00",
-      "url": "https://www.konzerthaus.de/de/programm/fuhrung-durch-das-konzerthaus-berlin/13132",
-      "description": "in deutscher Sprache"
-    },
-    {
-      "id": "7bb4f1c5ae",
-      "title": "Guided tour of the Konzerthaus Berlin",
-      "category": "Konzert",
-      "venue": "Konzerthaus Berlin",
-      "date": "2026-11-28",
-      "time": "20:00",
-      "url": "https://www.konzerthaus.de/de/programm/guided-tour-of-the-konzerthaus-berlin/12978",
-      "description": "in English"
-    },
-    {
-      "id": "265439f178",
-      "title": "Konzerthausorchester Berlin, Aurel Dawidiuk",
-      "category": "Konzert",
-      "venue": "Konzerthaus Berlin",
-      "date": "2026-11-28",
-      "time": "20:00",
-      "url": "https://www.konzerthaus.de/de/programm/konzerthausorchester-berlin-aurel-dawidiuk/12522",
-      "description": "mit Anastasia Kobekina"
-    },
     {
       "id": "f9804fdfb1",
       "title": "beschenkt",
@@ -130,6 +80,46 @@
       "time": "20:00",
       "url": "https://www.konzerthaus.de/de/programm/lyambiko/13322",
       "description": "My Favourite Christmas Songs"
+    },
+    {
+      "id": "b5551b4998",
+      "title": "Mozart-Matinee",
+      "category": "Konzert",
+      "venue": "Konzerthaus Berlin",
+      "date": "2026-12-13",
+      "time": "20:00",
+      "url": "https://www.konzerthaus.de/de/programm/mozart-matinee/12541",
+      "description": "mit dem Konzerthausorchester Berlin und Giovanni Antonini"
+    },
+    {
+      "id": "458f372328",
+      "title": "KlangKüken",
+      "category": "Konzert",
+      "venue": "Konzerthaus Berlin",
+      "date": "2026-12-13",
+      "time": "20:00",
+      "url": "https://www.konzerthaus.de/de/programm/klangkuken/12542",
+      "description": "Weihnachtsstern – Plätzchenklang und Schneeflockengeflüster"
+    },
+    {
+      "id": "4913d290f6",
+      "title": "Friedelise Stutte alias Hildegard Knef",
+      "category": "Konzert",
+      "venue": "Konzerthaus Berlin",
+      "date": "2026-12-13",
+      "time": "20:00",
+      "url": "https://www.konzerthaus.de/de/programm/friedelise-stutte-alias-hildegard-knef/13323",
+      "description": "„Ich will alles“"
+    },
+    {
+      "id": "af9ba80d07",
+      "title": "Konzerthausorchester Berlin, Giovanni Antonini",
+      "category": "Konzert",
+      "venue": "Konzerthaus Berlin",
+      "date": "2026-12-13",
+      "time": "20:00",
+      "url": "https://www.konzerthaus.de/de/programm/konzerthausorchester-berlin-giovanni-antonini/12543",
+      "description": ""
     }
   ]
 }
