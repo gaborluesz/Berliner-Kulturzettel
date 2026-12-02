@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T18:09:56.904983+00:00",
+  "generated": "2026-12-02T01:00:43.224244+00:00",
   "events": [
     {
       "id": "c246a23cbd",
@@ -100,6 +100,26 @@
       "time": "20:00",
       "url": "https://www.konzerthaus.de/de/programm/konzerthaus-brass-berlin/12923",
       "description": "Weihnachtskonzert mit den Blechbläsern des Konzerthausorchesters"
+    },
+    {
+      "id": "6829cd33fc",
+      "title": "David Hermlin and his Swing Dance Orchestra",
+      "category": "Konzert",
+      "venue": "Konzerthaus Berlin",
+      "date": "2026-12-15",
+      "time": "20:00",
+      "url": "https://www.konzerthaus.de/de/programm/david-hermlin-and-his-swing-dance-orchestra/13324",
+      "description": "Christmas in Swing"
+    },
+    {
+      "id": "b878a479e9",
+      "title": "Espresso-Konzert",
+      "category": "Konzert",
+      "venue": "Konzerthaus Berlin",
+      "date": "2026-12-16",
+      "time": "20:00",
+      "url": "https://www.konzerthaus.de/de/programm/espresso-konzert/12544",
+      "description": "Koffein für die Ohren – mit Mitgliedern der Kurt-Sanderling-Akademie des Konzerthausorchesters Berlin"
     }
   ]
 }
