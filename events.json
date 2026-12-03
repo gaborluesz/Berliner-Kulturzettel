@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T01:00:43.224244+00:00",
+  "generated": "2026-12-03T06:05:08.034510+00:00",
   "events": [
     {
       "id": "c246a23cbd",
@@ -120,6 +120,16 @@
       "time": "20:00",
       "url": "https://www.konzerthaus.de/de/programm/espresso-konzert/12544",
       "description": "Koffein für die Ohren – mit Mitgliedern der Kurt-Sanderling-Akademie des Konzerthausorchesters Berlin"
+    },
+    {
+      "id": "c17879de9f",
+      "title": "musica reanimata – Gesprächskonzert",
+      "category": "Konzert",
+      "venue": "Konzerthaus Berlin",
+      "date": "2026-12-17",
+      "time": "20:00",
+      "url": "https://www.konzerthaus.de/de/programm/musica-reanimata-gesprachskonzert/12545",
+      "description": "Verfolgung in West und Ost: Gustav Lewin und Lev Abeliovich"
     }
   ]
 }
