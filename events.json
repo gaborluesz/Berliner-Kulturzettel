@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T06:05:08.034510+00:00",
+  "generated": "2026-12-04T14:13:58.194892+00:00",
   "events": [
     {
       "id": "c246a23cbd",
@@ -130,6 +130,16 @@
       "time": "20:00",
       "url": "https://www.konzerthaus.de/de/programm/musica-reanimata-gesprachskonzert/12545",
       "description": "Verfolgung in West und Ost: Gustav Lewin und Lev Abeliovich"
+    },
+    {
+      "id": "c423fea65d",
+      "title": "Ramal Ensemble",
+      "category": "Konzert",
+      "venue": "Konzerthaus Berlin",
+      "date": "2026-12-18",
+      "time": "20:00",
+      "url": "https://www.konzerthaus.de/de/programm/ramal-ensemble/13513",
+      "description": "OrientEcho"
     }
   ]
 }
