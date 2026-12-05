@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T14:13:58.194892+00:00",
+  "generated": "2026-12-05T15:05:45.681787+00:00",
   "events": [
     {
       "id": "c246a23cbd",
@@ -99,7 +99,7 @@
       "date": "2026-12-14",
       "time": "20:00",
       "url": "https://www.konzerthaus.de/de/programm/konzerthaus-brass-berlin/12923",
-      "description": "Weihnachtskonzert mit den Blechbläsern des Konzerthausorchesters"
+      "description": "Feliz Navidad – Weihnachtskonzert mit den Blechbläsern des Konzerthausorchesters"
     },
     {
       "id": "6829cd33fc",
@@ -140,6 +140,36 @@
       "time": "20:00",
       "url": "https://www.konzerthaus.de/de/programm/ramal-ensemble/13513",
       "description": "OrientEcho"
+    },
+    {
+      "id": "68c071910d",
+      "title": "FamilienKonzert mit dem Konzerthausorchester",
+      "category": "Konzert",
+      "venue": "Konzerthaus Berlin",
+      "date": "2026-12-19",
+      "time": "20:00",
+      "url": "https://www.konzerthaus.de/de/programm/familienkonzert-mit-dem-konzerthausorchester/12546",
+      "description": "Nussknacker und Puderzucker - Ein Orchester backt zu Weihnachten"
+    },
+    {
+      "id": "0fc83b76af",
+      "title": "Führung durch das Konzerthaus Berlin",
+      "category": "Konzert",
+      "venue": "Konzerthaus Berlin",
+      "date": "2026-12-19",
+      "time": "20:00",
+      "url": "https://www.konzerthaus.de/de/programm/fuhrung-durch-das-konzerthaus-berlin/13133",
+      "description": "in deutscher Sprache"
+    },
+    {
+      "id": "a7e0edb391",
+      "title": "Führung durch das Konzerthaus BerlinGuided tour of the Konzerthaus Berlin",
+      "category": "Konzert",
+      "venue": "Konzerthaus Berlin",
+      "date": "2026-12-19",
+      "time": "20:00",
+      "url": "https://www.konzerthaus.de/de/programm/fuhrung-durch-das-konzerthaus-berlinguided-tour-of-the-konzerthaus-berlin/13623",
+      "description": "in English"
     }
   ]
 }
