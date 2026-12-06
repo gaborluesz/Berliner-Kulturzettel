@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T15:05:45.681787+00:00",
+  "generated": "2026-12-06T15:06:30.547670+00:00",
   "events": [
     {
       "id": "c246a23cbd",
@@ -170,6 +170,36 @@
       "time": "20:00",
       "url": "https://www.konzerthaus.de/de/programm/fuhrung-durch-das-konzerthaus-berlinguided-tour-of-the-konzerthaus-berlin/13623",
       "description": "in English"
+    },
+    {
+      "id": "5ea9f7c53e",
+      "title": "Wiener Sängerknaben",
+      "category": "Konzert",
+      "venue": "Konzerthaus Berlin",
+      "date": "2026-12-20",
+      "time": "20:00",
+      "url": "https://www.konzerthaus.de/de/programm/wiener-sangerknaben/13385",
+      "description": "Weihnachtskonzert"
+    },
+    {
+      "id": "0ec89468c0",
+      "title": "Festkonzert L‘Orchestra I Sedici",
+      "category": "Konzert",
+      "venue": "Konzerthaus Berlin",
+      "date": "2026-12-20",
+      "time": "20:00",
+      "url": "https://www.konzerthaus.de/de/programm/festkonzert-lorchestra-i-sedici/13273",
+      "description": "internationales Streichorchester"
+    },
+    {
+      "id": "1a2238b567",
+      "title": "Devid Striesow",
+      "category": "Konzert",
+      "venue": "Konzerthaus Berlin",
+      "date": "2026-12-20",
+      "time": "20:00",
+      "url": "https://www.konzerthaus.de/de/programm/devid-striesow/13409",
+      "description": "Weihnachtsgeschichten"
     }
   ]
 }
