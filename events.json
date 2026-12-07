@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T15:06:30.547670+00:00",
+  "generated": "2026-12-07T18:16:08.790269+00:00",
   "events": [
     {
       "id": "c246a23cbd",
@@ -200,6 +200,16 @@
       "time": "20:00",
       "url": "https://www.konzerthaus.de/de/programm/devid-striesow/13409",
       "description": "Weihnachtsgeschichten"
+    },
+    {
+      "id": "c80691de91",
+      "title": "Belgrade Chamber Orchestra, Daniel Geiss",
+      "category": "Konzert",
+      "venue": "Konzerthaus Berlin",
+      "date": "2026-12-21",
+      "time": "20:00",
+      "url": "https://www.konzerthaus.de/de/programm/belgrade-chamber-orchestra-daniel-geiss/12548",
+      "description": "mit Daniel Hope"
     }
   ]
 }
