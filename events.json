@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T18:16:08.790269+00:00",
+  "generated": "2026-12-08T17:34:26.793882+00:00",
   "events": [
     {
       "id": "c246a23cbd",
@@ -210,6 +210,16 @@
       "time": "20:00",
       "url": "https://www.konzerthaus.de/de/programm/belgrade-chamber-orchestra-daniel-geiss/12548",
       "description": "mit Daniel Hope"
+    },
+    {
+      "id": "9fc4535844",
+      "title": "Johann Sebastian Bach: Weihnachtsoratorium, Kantaten I-III und VI",
+      "category": "Konzert",
+      "venue": "Konzerthaus Berlin",
+      "date": "2026-12-22",
+      "time": "20:00",
+      "url": "https://www.konzerthaus.de/de/programm/johann-sebastian-bach-weihnachtsoratorium-kantaten-i-iii-und-vi/13452",
+      "description": ""
     }
   ]
 }
