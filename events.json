@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T17:34:26.793882+00:00",
+  "generated": "2026-12-09T19:53:14.502376+00:00",
   "events": [
     {
       "id": "c246a23cbd",
@@ -220,6 +220,26 @@
       "time": "20:00",
       "url": "https://www.konzerthaus.de/de/programm/johann-sebastian-bach-weihnachtsoratorium-kantaten-i-iii-und-vi/13452",
       "description": ""
+    },
+    {
+      "id": "a5085ca847",
+      "title": "Ensemble der Neuen Philharmonie und Chor KlangSpiel",
+      "category": "Konzert",
+      "venue": "Konzerthaus Berlin",
+      "date": "2026-12-23",
+      "time": "20:00",
+      "url": "https://www.konzerthaus.de/de/programm/ensemble-der-neuen-philharmonie-und-chor-klangspiel/13474",
+      "description": "Joy to the World: Weihnachtsmusik & Weihnachtslieder"
+    },
+    {
+      "id": "125144a673",
+      "title": "Berliner Singakademie – Weihnachtskonzert",
+      "category": "Konzert",
+      "venue": "Konzerthaus Berlin",
+      "date": "2026-12-23",
+      "time": "20:00",
+      "url": "https://www.konzerthaus.de/de/programm/berliner-singakademie-weihnachtskonzert/13506",
+      "description": "Georg Friedrich Händel – Messiah"
     }
   ]
 }
