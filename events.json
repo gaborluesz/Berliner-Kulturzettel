@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T21:52:49.445461+00:00",
+  "generated": "2026-12-11T22:46:31.972093+00:00",
   "events": [
     {
       "id": "c246a23cbd",
@@ -240,6 +240,26 @@
       "time": "20:00",
       "url": "https://www.konzerthaus.de/de/programm/berliner-singakademie-weihnachtskonzert/13506",
       "description": "Georg Friedrich Händel – Messiah"
+    },
+    {
+      "id": "f5c5b94990",
+      "title": "Weihnachtliche Orgelmusik",
+      "category": "Konzert",
+      "venue": "Konzerthaus Berlin",
+      "date": "2026-12-25",
+      "time": "20:00",
+      "url": "https://www.konzerthaus.de/de/programm/weihnachtliche-orgelmusik/12549",
+      "description": "mit Christoph Schoener"
+    },
+    {
+      "id": "b6afd52e3c",
+      "title": "Anhaltische Philharmonie Dessau",
+      "category": "Konzert",
+      "venue": "Konzerthaus Berlin",
+      "date": "2026-12-25",
+      "time": "20:00",
+      "url": "https://www.konzerthaus.de/de/programm/anhaltische-philharmonie-dessau/13386",
+      "description": "Großes Berliner Weihnachtsfestkonzert"
     }
   ]
 }
