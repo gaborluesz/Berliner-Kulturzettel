@@ -1,26 +1,6 @@
 {
-  "generated": "2026-12-11T22:46:31.972093+00:00",
+  "generated": "2026-12-12T21:27:57.364526+00:00",
   "events": [
-    {
-      "id": "c246a23cbd",
-      "title": "Kammermusik des Konzerthausorchesters",
-      "category": "Konzert",
-      "venue": "Konzerthaus Berlin",
-      "date": "2026-12-11",
-      "time": "20:00",
-      "url": "https://www.konzerthaus.de/de/programm/kammermusik-des-konzerthausorchesters/12788",
-      "description": "mit dem Horenstein Ensemble"
-    },
-    {
-      "id": "63a3d801fe",
-      "title": "Kammerorchester der Hochschule für Musik Hanns Eisler Berlin",
-      "category": "Konzert",
-      "venue": "Konzerthaus Berlin",
-      "date": "2026-12-11",
-      "time": "20:00",
-      "url": "https://www.konzerthaus.de/de/programm/kammerorchester-der-hochschule-fur-musik-hanns-eisler-berlin/13423",
-      "description": ""
-    },
     {
       "id": "372e7f8650",
       "title": "KlangKüken",
@@ -60,6 +40,16 @@
       "time": "20:00",
       "url": "https://www.konzerthaus.de/de/programm/mozart-matinee/12541",
       "description": "mit dem Konzerthausorchester Berlin und Giovanni Antonini"
+    },
+    {
+      "id": "2025ed6191",
+      "title": "Kinderbetreuung Mozart-Matinee",
+      "category": "Konzert",
+      "venue": "Konzerthaus Berlin",
+      "date": "2026-12-13",
+      "time": "20:00",
+      "url": "https://www.konzerthaus.de/de/programm/kinderbetreuung-mozart-matinee/13645",
+      "description": "KlangKüken – Weihnachtsstern – Plätzchenklang und Schneeflockengeflüster"
     },
     {
       "id": "458f372328",
@@ -260,6 +250,26 @@
       "time": "20:00",
       "url": "https://www.konzerthaus.de/de/programm/anhaltische-philharmonie-dessau/13386",
       "description": "Großes Berliner Weihnachtsfestkonzert"
+    },
+    {
+      "id": "cca937564e",
+      "title": "Rundfunk-Kinderchor Berlin, Carsten Schultze",
+      "category": "Konzert",
+      "venue": "Konzerthaus Berlin",
+      "date": "2026-12-26",
+      "time": "20:00",
+      "url": "https://www.konzerthaus.de/de/programm/rundfunk-kinderchor-berlin-carsten-schultze/13507",
+      "description": "Weihnachtsliedersingen"
+    },
+    {
+      "id": "a8fae2dd54",
+      "title": "Chor der Erlöserkirche Berlin-Lichtenberg, Camerata Instrumentale Berlin",
+      "category": "Konzert",
+      "venue": "Konzerthaus Berlin",
+      "date": "2026-12-26",
+      "time": "20:00",
+      "url": "https://www.konzerthaus.de/de/programm/chor-der-erloserkirche-berlin-lichtenberg-camerata-instrumentale-berlin/13387",
+      "description": "Johann Sebastian Bach, Weihnachts-Oratorium"
     }
   ]
 }
