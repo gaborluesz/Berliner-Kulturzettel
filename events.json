@@ -1,66 +1,6 @@
 {
-  "generated": "2026-12-13T20:48:44.040561+00:00",
+  "generated": "2026-12-15T00:17:59.888442+00:00",
   "events": [
-    {
-      "id": "b5551b4998",
-      "title": "Mozart-Matinee",
-      "category": "Konzert",
-      "venue": "Konzerthaus Berlin",
-      "date": "2026-12-13",
-      "time": "20:00",
-      "url": "https://www.konzerthaus.de/de/programm/mozart-matinee/12541",
-      "description": "mit dem Konzerthausorchester Berlin und Giovanni Antonini"
-    },
-    {
-      "id": "2025ed6191",
-      "title": "Kinderbetreuung Mozart-Matinee",
-      "category": "Konzert",
-      "venue": "Konzerthaus Berlin",
-      "date": "2026-12-13",
-      "time": "20:00",
-      "url": "https://www.konzerthaus.de/de/programm/kinderbetreuung-mozart-matinee/13645",
-      "description": "KlangKüken – Weihnachtsstern – Plätzchenklang und Schneeflockengeflüster"
-    },
-    {
-      "id": "458f372328",
-      "title": "KlangKüken",
-      "category": "Konzert",
-      "venue": "Konzerthaus Berlin",
-      "date": "2026-12-13",
-      "time": "20:00",
-      "url": "https://www.konzerthaus.de/de/programm/klangkuken/12542",
-      "description": "Weihnachtsstern – Plätzchenklang und Schneeflockengeflüster"
-    },
-    {
-      "id": "4913d290f6",
-      "title": "Friedelise Stutte alias Hildegard Knef",
-      "category": "Konzert",
-      "venue": "Konzerthaus Berlin",
-      "date": "2026-12-13",
-      "time": "20:00",
-      "url": "https://www.konzerthaus.de/de/programm/friedelise-stutte-alias-hildegard-knef/13323",
-      "description": "„Ich will alles“"
-    },
-    {
-      "id": "af9ba80d07",
-      "title": "Konzerthausorchester Berlin, Giovanni Antonini",
-      "category": "Konzert",
-      "venue": "Konzerthaus Berlin",
-      "date": "2026-12-13",
-      "time": "20:00",
-      "url": "https://www.konzerthaus.de/de/programm/konzerthausorchester-berlin-giovanni-antonini/12543",
-      "description": ""
-    },
-    {
-      "id": "98411be67c",
-      "title": "Konzerthaus Brass Berlin",
-      "category": "Konzert",
-      "venue": "Konzerthaus Berlin",
-      "date": "2026-12-14",
-      "time": "20:00",
-      "url": "https://www.konzerthaus.de/de/programm/konzerthaus-brass-berlin/12923",
-      "description": "Feliz Navidad – Weihnachtskonzert mit den Blechbläsern des Konzerthausorchesters"
-    },
     {
       "id": "6829cd33fc",
       "title": "David Hermlin and his Swing Dance Orchestra",
@@ -260,6 +200,16 @@
       "time": "20:00",
       "url": "https://www.konzerthaus.de/de/programm/chopin-gala-jahresabschlusskonzert-2026/13378",
       "description": ""
+    },
+    {
+      "id": "6f6dcc29a3",
+      "title": "Klassische Philharmonie Bonn, Moritz Ter-Nedden",
+      "category": "Konzert",
+      "venue": "Konzerthaus Berlin",
+      "date": "2026-12-28",
+      "time": "20:00",
+      "url": "https://www.konzerthaus.de/de/programm/klassische-philharmonie-bonn-moritz-ter-nedden/13359",
+      "description": "Italienischer Opernglanz zur Weihnachtszeit"
     }
   ]
 }
