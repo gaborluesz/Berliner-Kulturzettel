@@ -1,16 +1,6 @@
 {
-  "generated": "2026-12-15T00:17:59.888442+00:00",
+  "generated": "2026-12-16T01:50:48.857829+00:00",
   "events": [
-    {
-      "id": "6829cd33fc",
-      "title": "David Hermlin and his Swing Dance Orchestra",
-      "category": "Konzert",
-      "venue": "Konzerthaus Berlin",
-      "date": "2026-12-15",
-      "time": "20:00",
-      "url": "https://www.konzerthaus.de/de/programm/david-hermlin-and-his-swing-dance-orchestra/13324",
-      "description": "Christmas in Swing"
-    },
     {
       "id": "b878a479e9",
       "title": "Espresso-Konzert",
@@ -210,6 +200,26 @@
       "time": "20:00",
       "url": "https://www.konzerthaus.de/de/programm/klassische-philharmonie-bonn-moritz-ter-nedden/13359",
       "description": "Italienischer Opernglanz zur Weihnachtszeit"
+    },
+    {
+      "id": "3178c6862f",
+      "title": "Rundfunk-Sinfonieorchester Berlin, Delyana Lazarova",
+      "category": "Konzert",
+      "venue": "Konzerthaus Berlin",
+      "date": "2026-12-30",
+      "time": "20:00",
+      "url": "https://www.konzerthaus.de/de/programm/rundfunk-sinfonieorchester-berlin-delyana-lazarova/13326",
+      "description": "mit dem Rundfunkchor Berlin"
+    },
+    {
+      "id": "0bec1b9de0",
+      "title": "Synergia Piano Trio",
+      "category": "Konzert",
+      "venue": "Konzerthaus Berlin",
+      "date": "2026-12-30",
+      "time": "20:00",
+      "url": "https://www.konzerthaus.de/de/programm/synergia-piano-trio/13475",
+      "description": "Festliches Konzert zum Jahreswechsel: Jahreszeiten von Piazzolla, Musik von Debussy, Ravel, Turina"
     }
   ]
 }
