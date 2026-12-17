@@ -1,16 +1,6 @@
 {
-  "generated": "2026-12-16T16:38:16.135470+00:00",
+  "generated": "2026-12-17T12:16:00.785671+00:00",
   "events": [
-    {
-      "id": "b878a479e9",
-      "title": "Espresso-Konzert",
-      "category": "Konzert",
-      "venue": "Konzerthaus Berlin",
-      "date": "2026-12-16",
-      "time": "20:00",
-      "url": "https://www.konzerthaus.de/de/programm/espresso-konzert/12544",
-      "description": "Koffein für die Ohren – mit Mitgliedern der Kurt-Sanderling-Akademie des Konzerthausorchesters Berlin"
-    },
     {
       "id": "c17879de9f",
       "title": "musica reanimata – Gesprächskonzert",
@@ -220,6 +210,26 @@
       "time": "20:00",
       "url": "https://www.konzerthaus.de/de/programm/synergia-piano-trio/13475",
       "description": "Festliches Konzert zum Jahreswechsel: Jahreszeiten von Piazzolla, Musik von Debussy, Ravel, Turina"
+    },
+    {
+      "id": "b37b4b53fc",
+      "title": "Rundfunk-Sinfonieorchester Berlin, Delyana Lazarova",
+      "category": "Konzert",
+      "venue": "Konzerthaus Berlin",
+      "date": "2026-12-31",
+      "time": "20:00",
+      "url": "https://www.konzerthaus.de/de/programm/rundfunk-sinfonieorchester-berlin-delyana-lazarova/13327",
+      "description": "mit dem Rundfunkchor Berlin"
+    },
+    {
+      "id": "88bce88e1d",
+      "title": "Konzert zum Jahreswechsel",
+      "category": "Konzert",
+      "venue": "Konzerthaus Berlin",
+      "date": "2026-12-31",
+      "time": "20:00",
+      "url": "https://www.konzerthaus.de/de/programm/konzert-zum-jahreswechsel/12550",
+      "description": "mit dem Konzerthausorchester Berlin, Anja Bihlmaier und Bruce Liu"
     }
   ]
 }
