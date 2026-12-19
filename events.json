@@ -1,16 +1,6 @@
 {
-  "generated": "2026-12-18T11:54:46.095897+00:00",
+  "generated": "2026-12-19T11:24:37.682439+00:00",
   "events": [
-    {
-      "id": "c423fea65d",
-      "title": "Ramal Ensemble",
-      "category": "Konzert",
-      "venue": "Konzerthaus Berlin",
-      "date": "2026-12-18",
-      "time": "20:00",
-      "url": "https://www.konzerthaus.de/de/programm/ramal-ensemble/13513",
-      "description": "OrientEcho"
-    },
     {
       "id": "68c071910d",
       "title": "FamilienKonzert mit dem Konzerthausorchester",
@@ -32,13 +22,13 @@
       "description": "in deutscher Sprache"
     },
     {
-      "id": "a7e0edb391",
-      "title": "Führung durch das Konzerthaus BerlinGuided tour of the Konzerthaus Berlin",
+      "id": "ea16c2319d",
+      "title": "Guided tour of the Konzerthaus Berlin",
       "category": "Konzert",
       "venue": "Konzerthaus Berlin",
       "date": "2026-12-19",
       "time": "20:00",
-      "url": "https://www.konzerthaus.de/de/programm/fuhrung-durch-das-konzerthaus-berlinguided-tour-of-the-konzerthaus-berlin/13623",
+      "url": "https://www.konzerthaus.de/de/programm/guided-tour-of-the-konzerthaus-berlin/13623",
       "description": "in English"
     },
     {
