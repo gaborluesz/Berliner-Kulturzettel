@@ -1,36 +1,6 @@
 {
-  "generated": "2026-12-20T11:31:37.043027+00:00",
+  "generated": "2026-12-21T14:03:23.885380+00:00",
   "events": [
-    {
-      "id": "5ea9f7c53e",
-      "title": "Wiener Sängerknaben",
-      "category": "Konzert",
-      "venue": "Konzerthaus Berlin",
-      "date": "2026-12-20",
-      "time": "20:00",
-      "url": "https://www.konzerthaus.de/de/programm/wiener-sangerknaben/13385",
-      "description": "Weihnachtskonzert"
-    },
-    {
-      "id": "0ec89468c0",
-      "title": "Festkonzert L‘Orchestra I Sedici",
-      "category": "Konzert",
-      "venue": "Konzerthaus Berlin",
-      "date": "2026-12-20",
-      "time": "20:00",
-      "url": "https://www.konzerthaus.de/de/programm/festkonzert-lorchestra-i-sedici/13273",
-      "description": "internationales Streichorchester"
-    },
-    {
-      "id": "1a2238b567",
-      "title": "Devid Striesow",
-      "category": "Konzert",
-      "venue": "Konzerthaus Berlin",
-      "date": "2026-12-20",
-      "time": "20:00",
-      "url": "https://www.konzerthaus.de/de/programm/devid-striesow/13409",
-      "description": "Weihnachtsgeschichten"
-    },
     {
       "id": "c80691de91",
       "title": "Belgrade Chamber Orchestra, Daniel Geiss",
