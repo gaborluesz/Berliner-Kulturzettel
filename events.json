@@ -1,26 +1,6 @@
 {
-  "generated": "2026-12-26T12:19:41.213294+00:00",
+  "generated": "2026-12-27T12:33:51.872565+00:00",
   "events": [
-    {
-      "id": "cca937564e",
-      "title": "Rundfunk-Kinderchor Berlin, Carsten Schultze",
-      "category": "Konzert",
-      "venue": "Konzerthaus Berlin",
-      "date": "2026-12-26",
-      "time": "20:00",
-      "url": "https://www.konzerthaus.de/de/programm/rundfunk-kinderchor-berlin-carsten-schultze/13507",
-      "description": "Weihnachtsliedersingen"
-    },
-    {
-      "id": "a8fae2dd54",
-      "title": "Chor der Erlöserkirche Berlin-Lichtenberg, Camerata Instrumentale Berlin",
-      "category": "Konzert",
-      "venue": "Konzerthaus Berlin",
-      "date": "2026-12-26",
-      "time": "20:00",
-      "url": "https://www.konzerthaus.de/de/programm/chor-der-erloserkirche-berlin-lichtenberg-camerata-instrumentale-berlin/13387",
-      "description": "Johann Sebastian Bach, Weihnachts-Oratorium"
-    },
     {
       "id": "513c95490e",
       "title": "Tschechische Symphoniker Prag",
@@ -90,6 +70,46 @@
       "time": "20:00",
       "url": "https://www.konzerthaus.de/de/programm/konzert-zum-jahreswechsel/12550",
       "description": "mit dem Konzerthausorchester Berlin, Anja Bihlmaier und Bruce Liu"
+    },
+    {
+      "id": "3b1ede63d6",
+      "title": "RasselBande – BabyKonzert",
+      "category": "Konzert",
+      "venue": "Konzerthaus Berlin",
+      "date": "2027-01-10",
+      "time": "20:00",
+      "url": "https://www.konzerthaus.de/de/programm/rasselbande-babykonzert/12706",
+      "description": "„Zupf Dir ein Wölkchen aus dem KlangWolkenWeiß“"
+    },
+    {
+      "id": "a37997158c",
+      "title": "Neujahrskonzert der VS Kultur",
+      "category": "Konzert",
+      "venue": "Konzerthaus Berlin",
+      "date": "2027-01-10",
+      "time": "20:00",
+      "url": "https://www.konzerthaus.de/de/programm/neujahrskonzert-der-vs-kultur/13354",
+      "description": "mit den Brandenburger Symphonikern"
+    },
+    {
+      "id": "844930ec35",
+      "title": "David Hermlin Trio",
+      "category": "Konzert",
+      "venue": "Konzerthaus Berlin",
+      "date": "2027-01-10",
+      "time": "20:00",
+      "url": "https://www.konzerthaus.de/de/programm/david-hermlin-trio/13332",
+      "description": "We Got Rhythm"
+    },
+    {
+      "id": "7ff20b04ef",
+      "title": "Junges Ensemble Berlin, Konzerthausorchester Berlin",
+      "category": "Konzert",
+      "venue": "Konzerthaus Berlin",
+      "date": "2027-01-10",
+      "time": "20:00",
+      "url": "https://www.konzerthaus.de/de/programm/junges-ensemble-berlin-konzerthausorchester-berlin/12705",
+      "description": ""
     }
   ]
 }
