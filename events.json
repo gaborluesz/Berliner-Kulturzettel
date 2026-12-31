@@ -1,26 +1,6 @@
 {
-  "generated": "2026-12-30T13:34:31.147250+00:00",
+  "generated": "2026-12-31T13:49:06.290334+00:00",
   "events": [
-    {
-      "id": "3178c6862f",
-      "title": "Rundfunk-Sinfonieorchester Berlin, Delyana Lazarova",
-      "category": "Konzert",
-      "venue": "Konzerthaus Berlin",
-      "date": "2026-12-30",
-      "time": "20:00",
-      "url": "https://www.konzerthaus.de/de/programm/rundfunk-sinfonieorchester-berlin-delyana-lazarova/13326",
-      "description": "mit dem Rundfunkchor Berlin"
-    },
-    {
-      "id": "0bec1b9de0",
-      "title": "Synergia Piano Trio",
-      "category": "Konzert",
-      "venue": "Konzerthaus Berlin",
-      "date": "2026-12-30",
-      "time": "20:00",
-      "url": "https://www.konzerthaus.de/de/programm/synergia-piano-trio/13475",
-      "description": "Festliches Konzert zum Jahreswechsel: Jahreszeiten von Piazzolla, Musik von Debussy, Ravel, Turina"
-    },
     {
       "id": "b37b4b53fc",
       "title": "Rundfunk-Sinfonieorchester Berlin, Delyana Lazarova",
@@ -100,6 +80,16 @@
       "time": "20:00",
       "url": "https://www.konzerthaus.de/de/programm/rundfunk-sinfonieorchester-berlin-sir-mark-elder/13333",
       "description": "mit Gautier Capuçon"
+    },
+    {
+      "id": "35d9a8b456",
+      "title": "Neujahrskonzert der VS Kultur",
+      "category": "Konzert",
+      "venue": "Konzerthaus Berlin",
+      "date": "2027-01-14",
+      "time": "20:00",
+      "url": "https://www.konzerthaus.de/de/programm/neujahrskonzert-der-vs-kultur/13355",
+      "description": "mit dem Deutschen Filmorchester Babelsberg"
     }
   ]
 }
