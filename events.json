@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T14:25:04.318846+00:00",
+  "generated": "2027-01-02T12:56:10.710986+00:00",
   "events": [
     {
       "id": "3b1ede63d6",
@@ -80,6 +80,16 @@
       "time": "20:00",
       "url": "https://www.konzerthaus.de/de/programm/espresso-konzert/12555",
       "description": "Koffein für die Ohren – Trumpet Summit feat. Kaiser, Böhmer, Stadtfeld"
+    },
+    {
+      "id": "285c903b5b",
+      "title": "Führung durch das Konzerthaus Berlin",
+      "category": "Konzert",
+      "venue": "Konzerthaus Berlin",
+      "date": "2027-01-16",
+      "time": "20:00",
+      "url": "https://www.konzerthaus.de/de/programm/fuhrung-durch-das-konzerthaus-berlin/13134",
+      "description": "in deutscher Sprache"
     }
   ]
 }
